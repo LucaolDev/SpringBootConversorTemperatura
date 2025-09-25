@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="" xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <form th:action="@{/converter}" method="post">
+        <label>Temperatura Celcius</label>
+        <input type="text" name="celcius" placeholder="Ex. 12.5" required>
+        <button type="submit">Converter</button>
+    </form>
+    <p th:if="${fahrenheit != null}">Temperatura fahrenheit <strong
+            th:text="${fahrenheit}"></strong> </p>
+
+</body>
+</html>
